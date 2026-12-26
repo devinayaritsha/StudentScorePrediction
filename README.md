@@ -1,0 +1,2 @@
+# StudentScorePrediction
+Buat belajar AI
